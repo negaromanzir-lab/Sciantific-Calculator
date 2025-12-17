@@ -1,0 +1,314 @@
+/* Root styling */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #f5f5f5;
+}
+
+/* Title styling */
+.title-label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* Theme toggle button */
+.theme-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-font-size: 16px;
+}
+
+.theme-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* Display field */
+.display-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 24px;
+    -fx-font-family: "Consolas", monospace;
+    -fx-padding: 10;
+}
+
+/* Button base styling */
+.button {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+}
+
+/* Number buttons */
+.number-button {
+    -fx-background-color: #ecf0f1;
+    -fx-text-fill: #2c3e50;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+}
+
+.number-button:hover {
+    -fx-background-color: #d5dbdb;
+}
+
+.number-button:pressed {
+    -fx-background-color: #bdc3c7;
+}
+
+/* Operator buttons */
+.operator-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-border-color: #2980b9;
+    -fx-border-width: 1;
+}
+
+.operator-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.operator-button:pressed {
+    -fx-background-color: #21618c;
+}
+
+/* Equals button */
+.equals-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-border-color: #c0392b;
+    -fx-border-width: 1;
+}
+
+.equals-button:hover {
+    -fx-background-color: #c0392b;
+}
+
+.equals-button:pressed {
+    -fx-background-color: #a93226;
+}
+
+/* Scientific function buttons */
+.scientific-button {
+    -fx-background-color: #9b59b6;
+    -fx-text-fill: white;
+    -fx-border-color: #8e44ad;
+    -fx-border-width: 1;
+    -fx-font-size: 12px;
+}
+
+.scientific-button:hover {
+    -fx-background-color: #8e44ad;
+}
+
+.scientific-button:pressed {
+    -fx-background-color: #7d3c98;
+}
+
+/* Mode button */
+.mode-button {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+    -fx-border-color: #e67e22;
+    -fx-border-width: 1;
+}
+
+.mode-button:hover {
+    -fx-background-color: #e67e22;
+}
+
+.mode-button:selected {
+    -fx-background-color: #d35400;
+}
+
+/* History area */
+.history-area {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 12px;
+}
+
+/* Clear button */
+.clear-button {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-border-color: #c0392b;
+    -fx-border-width: 1;
+}
+
+.clear-button:hover {
+    -fx-background-color: #c0392b;
+}
+
+/* Currency converter styling */
+.currency-title {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.amount-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 16px;
+    -fx-font-family: "Consolas", monospace;
+    -fx-padding: 8;
+}
+
+.currency-combo {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.swap-button {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-min-width: 40;
+    -fx-min-height: 40;
+    -fx-font-size: 16px;
+}
+
+.swap-button:hover {
+    -fx-background-color: #e67e22;
+}
+
+.convert-button {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-padding: 10 20;
+    -fx-background-radius: 6;
+}
+
+.convert-button:hover {
+    -fx-background-color: #229954;
+}
+
+.refresh-button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 15;
+    -fx-background-radius: 6;
+}
+
+.refresh-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.result-label {
+    -fx-text-fill: #27ae60;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Consolas", monospace;
+}
+
+.last-updated-label {
+    -fx-text-fill: #7f8c8d;
+    -fx-font-size: 12px;
+    -fx-font-style: italic;
+}
+
+/* Dark theme */
+.dark-theme {
+    -fx-background-color: #2c3e50;
+}
+
+.dark-theme .title-label {
+    -fx-text-fill: #ecf0f1;
+}
+
+.dark-theme .display-field {
+    -fx-background-color: #34495e;
+    -fx-border-color: #5d6d7e;
+    -fx-text-fill: #ecf0f1;
+}
+
+.dark-theme .number-button {
+    -fx-background-color: #34495e;
+    -fx-text-fill: #ecf0f1;
+    -fx-border-color: #5d6d7e;
+}
+
+.dark-theme .number-button:hover {
+    -fx-background-color: #4a6741;
+}
+
+.dark-theme .history-area {
+    -fx-background-color: #34495e;
+    -fx-border-color: #5d6d7e;
+    -fx-text-fill: #ecf0f1;
+}
+
+.dark-theme .amount-field {
+    -fx-background-color: #34495e;
+    -fx-border-color: #5d6d7e;
+    -fx-text-fill: #ecf0f1;
+}
+
+.dark-theme .currency-title {
+    -fx-text-fill: #ecf0f1;
+}
+
+.dark-theme .last-updated-label {
+    -fx-text-fill: #bdc3c7;
+}
+
+/* Tab pane styling */
+.tab-pane {
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab-header-area {
+    -fx-padding: 0 0 10 0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #ecf0f1;
+    -fx-background-radius: 8 8 0 0;
+    -fx-padding: 10 20;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #3498db;
+}
+
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: bold;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: white;
+}
+
+.dark-theme .tab-pane .tab {
+    -fx-background-color: #34495e;
+}
+
+.dark-theme .tab-pane .tab:selected {
+    -fx-background-color: #3498db;
+}
+
+.dark-theme .tab-pane .tab .tab-label {
+    -fx-text-fill: #ecf0f1;
+}
